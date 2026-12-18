@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Station A is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Station A connects real estate owners and tenants with battery storage solutions to capture lucrative energy opportunities, accelerate clean power projects, and generate lease income while reducing carbon footprints. The platform simplifies energy management, amplifies value for property portfolios, and offers a fast path to clean megawatt capacity.
+
+**Areas:** Energy · RealEstate · BatteryStorage · CleanPower · Platform · Company
+
+## Station A on APIs.io
+
+Everything profiled for Station A is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/station-a/](https://apis.io/providers/station-a/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [Station A Account API](https://apis.io/apis/station-a/station-a-account-api/) — The account API from Station A, for account.
+- [Station A Admin API](https://apis.io/apis/station-a/station-a-admin-api/) — The admin API from Station A, for admin.
+- [Station A Auth API](https://apis.io/apis/station-a/station-a-auth-api/) — The auth API from Station A, for auth.
+- [Station A Content API](https://apis.io/apis/station-a/station-a-content-api/) — The content API from Station A, for content.
+- [Station A Export API](https://apis.io/apis/station-a/station-a-export-api/) — The export API from Station A, for export.
+- [Station A Link API](https://apis.io/apis/station-a/station-a-link-api/) — The link API from Station A, for link.
+- [Station A Maps API](https://apis.io/apis/station-a/station-a-maps-api/) — The maps API from Station A, for maps.
+- [Station A Marketplace API](https://apis.io/apis/station-a/station-a-marketplace-api/) — The marketplace API from Station A, for marketplace.
+- [Station A Meta API](https://apis.io/apis/station-a/station-a-meta-api/) — The meta API from Station A, for meta.
+- [Station A Organization API](https://apis.io/apis/station-a/station-a-organization-api/) — The organization API from Station A, for organization.
+- [Station A Portfolio API](https://apis.io/apis/station-a/station-a-portfolio-api/) — The portfolio API from Station A, for portfolio.
+- [Station A portfolio review API](https://apis.io/apis/station-a/station-a-portfolio-review-api/) — The portfolio review API from Station A, for portfolio review.
+- [Station A Projects API](https://apis.io/apis/station-a/station-a-projects-api/) — The Projects API from Station A, for projects.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Station A Agentic Access](https://apis.io/agentic-access/station-a/station-a-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AllCashMetricsSummary](https://apis.io/schemas/station-a/station-a-all-cash-metrics-summary/)
+- [Parcel](https://apis.io/schemas/station-a/station-a-parcel/)
+- [ProjectResponseForBuyer](https://apis.io/schemas/station-a/station-a-project-response-for-buyer/)
+- [Provider](https://apis.io/schemas/station-a/station-a-provider/)
+- [ProviderProfile](https://apis.io/schemas/station-a/station-a-provider-profile/)
+- [ProviderResponse](https://apis.io/schemas/station-a/station-a-provider-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Station A Context](https://apis.io/jsonld/station-a/station-a-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Station A API Rules](https://apis.io/rules/station-a/station-a-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Station A Domain Security](https://apis.io/security/station-a/station-a-domain-security/)
+- [Station A Vulnerability Disclosure](https://apis.io/security/station-a/station-a-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Station A Plans Pricing](https://apis.io/plans/station-a/station-a-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://stationa.com/)
+- [Documentation](https://help.stationa.com/)
+- [Pricing](https://stationa.com/pricing)
+- [Support](https://help.stationa.com)
+- [Blog](https://blog.stationa.com)
+- [Terms of service](https://stationa.com/terms)
+- [Privacy policy](https://stationa.com/privacy)
+- [GitHub](https://github.com/jerluc)
+- [Status](https://status.stationa.com/)
+
+## API Evangelist rating
+
+**Kin Score 48.2** — developing · rubric 0.30.0 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 57.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 23.1 |
+| Access clarity | 36.2 |
+
+**Agent readiness 36.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 20.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/station-a/](https://apis.io/providers/station-a/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Station A: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/station-a/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
